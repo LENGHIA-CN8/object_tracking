@@ -1,0 +1,15 @@
+name: p13_tracking
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - numpy<2
+      - torch
+      - torchvision
+      - opencv-contrib-python
+      - pandas
+      - tqdm
+      - pyyaml
+      - matplotlib
