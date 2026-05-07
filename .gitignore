@@ -22,3 +22,9 @@ VISUALIZATION_GUIDE.md
 *.pdf
 
 *.zip
+
+report_latex/
+scripts/
+report.docx
+docs/
+report.docx
